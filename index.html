@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <title>პოზიტიური რჩევა 🌟</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f8ff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    #popup-container {
+      text-align: center;
+      background: #fff;
+      border: 2px solid #4CAF50;
+      border-radius: 15px;
+      padding: 30px 20px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      max-width: 400px;
+    }
+
+    #positivity-btn {
+      margin-top: 20px;
+      padding: 12px 20px;
+      font-size: 16px;
+      background-color: #4CAF50;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    #positivity-btn:hover {
+      background-color: #45a049;
+    }
+
+    #positivity-text {
+      font-size: 18px;
+      color: #333;
+      min-height: 60px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="popup-container">
+  <div id="positivity-text">დააჭირე ღილაკს პოზიტივისთვის 🌟</div>
+  <button id="positivity-btn">დააჭირე თუ გინდა პოზიტივი 🌟</button>
+</div>
+
+<script>
+  const positivityBtn = document.getElementById('positivity-btn');
+  const positivityText = document.getElementById('positivity-text');
+
+  const tips = [
+    "ყოველ დღე იპოვე ერთი პატარა რამ, რაც ბედნიერებას გაძლევს 🌈",
+    "გაუღიმე რაიმეს, თუნდაც უცნობს, სითბო ვრცელდება 😄",
+    "მცირე ნაბიჯები დიდ შედეგს იძლევა, არ დანებდე!",
+    "ყველაფერი კარგად იქნება, მთავარია იჯერო საკუთარ თავში 💪",
+    "ყოველ დღეს დაიწყე პოზიტიური აზრით და შედეგი თვალშისაცემი იქნება!"
+  ];
+
+  positivityBtn.onclick = function() {
+    // შემთხვევითი რჩევა
+    const randomTip = tips[Math.floor(Math.random() * tips.length)];
+    positivityText.innerText = randomTip;
+    positivityBtn.style.display = 'none'; // ღილაკი დამალე
+  }
+</script>
+
+</body>
+</html>
+
